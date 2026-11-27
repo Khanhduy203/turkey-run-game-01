@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turkey Run — The Great Thanksgiving Escape</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2b1d12;
+    height: 100%;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+    color: #ffe9b0;
+  }
+  h1 {
+    margin: 0 0 10px 0;
+    font-size: 22px;
+    letter-spacing: 2px;
+    color: #ffcf3d;
+  }
+  #wrap {
+    width: min(960px, 96vw);
+  }
+  canvas {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: #7ec8ee;
+    border: 4px solid #ffcf3d;
+    border-radius: 12px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    touch-action: none;
+  }
+  #help {
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: center;
+    color: #d9c9a8;
+  }
+  #help b { color: #ffe9b0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <h1>TURKEY RUN — THE GREAT THANKSGIVING ESCAPE</h1>
+  <canvas id="game" width="960" height="540"></canvas>
+  <div id="help">
+    <b>SPACE / &uarr; / CLICK</b> jump &nbsp;•&nbsp; <b>&darr; / S</b> slide &nbsp;•&nbsp;
+    <b>ENTER</b> start &nbsp;•&nbsp; <b>R</b> restart &nbsp;•&nbsp; <b>P</b> pause &nbsp;•&nbsp; <b>M</b> mute<br>
+    Outrun Farmer Gus, dodge the oven and the falling carving knives, grab corn, and reach 1500&nbsp;m to escape Thanksgiving dinner.
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
